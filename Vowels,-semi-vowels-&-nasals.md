@@ -1,3 +1,5 @@
+# General tips
+Nasals sound best shortened and weakened, there should not be a lingering "n" sound.
 # a/ɑ
 # e
 # ɛ/ɛː
